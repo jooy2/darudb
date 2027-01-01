@@ -25,7 +25,7 @@ napi-derive = "3.6.9"
 # dynamic TLS, because Node.js loads the addon with `dlopen`, and the
 # initial-exec model the crate uses otherwise takes static TLS space that a
 # library loaded late may not find on Linux.
-mimalloc = { version = "0.1.52", default-features = false, features = ["v2", "local_dynamic_tls"] }
+mimalloc = { version = "3.7.3", default-features = false, features = ["v2", "local_dynamic_tls"] }
 # Wipes the copies of a key or a password that an asynchronous call keeps
 # until its task runs. Already in the build through the engine; Apache-2.0 OR
 # MIT.
